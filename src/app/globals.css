@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-void: #060604;
+  --color-deep: #0C0B09;
+  --color-surface: #131210;
+  --color-elevated: #1C1A17;
+  --color-muted: #2A2722;
+  --color-subtle: #6B6560;
+  --color-mid: #9A9390;
+  --color-cream: #F0EBE0;
+  --color-gold: #C4A97E;
+  --color-gold-light: #DEC9A0;
+  --color-gold-dim: #8A7558;
+
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Jost', system-ui, sans-serif;
+  --font-mono: 'DM Mono', monospace;
+
+  --ease-luxury: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-luxury: cubic-bezier(0.7, 0, 0.84, 0);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--color-void);
+  color: var(--color-cream);
+  font-family: var(--font-body);
+  font-weight: 300;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--color-gold-dim);
+  color: var(--color-cream);
+}
+
+::-webkit-scrollbar {
+  width: 2px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-void);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold-dim);
+}
+
+/* Primary layout container — confirmed to generate in Tailwind v4 */
+.site-container {
+  width: 100%;
+  padding-left: clamp(1.5rem, 10vw, 9rem);
+  padding-right: clamp(1.5rem, 10vw, 9rem);
+}
+
+.site-inner {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}

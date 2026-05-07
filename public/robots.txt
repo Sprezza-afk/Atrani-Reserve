@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Keep Next.js internals out of search indices
+Disallow: /_next/
+Disallow: /api/
